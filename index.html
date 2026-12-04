@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finn Buck's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="/images/favicon.ico">
+</head>
+<body>
+
+  <div class="page-wrap">
+
+    <header class="site-header">
+      <h1 class="site-title">Finn Buck</h1>
+      <p class="site-intro">
+        I'm a master's student graduating in Jan 2027 and I'm interested in how humans and machines can work together to be creative. In my research, I use techniques from machine learning to gain insights into how human creativity and problem solving works.
+        Below is a list of projects I have worked on in the past years.<br>
+        <br>
+        <b>My background:</b><br>
+        <em>BSc Mathematics and Philosophy</em>, University of St Andrews (2019--2023)<br>
+        <em>MSc Creative Intelligence and Technology</em>, Leiden University (2024--2027, <em>currently ongoing</em>)
+
+      </p>
+    </header>
+
+    <main class="projects">
+
+      <!-- ============================================================
+           PROJECT TEMPLATE — copy this block to add a new project
+           ============================================================
+
+      <article class="project">
+        <h2 class="project-title">Project Title</h2>
+        <img class="project-hero" src="images/your-hero-image.jpg" alt="Description" loading="lazy">
+        <p class="project-text">
+          Describe the project here. Can be multiple paragraphs.
+        </p>
+        <div class="project-gallery">
+          <img class="gallery-thumb" src="images/secondary-1.jpg" alt="Description" loading="lazy">
+          <img class="gallery-thumb" src="images/secondary-2.jpg" alt="Description" loading="lazy">
+          <img class="gallery-thumb" src="images/secondary-3.jpg" alt="Description" loading="lazy">
+        </div>
+      </article>
+
+           ============================================================ -->
+
+      <article class="project">
+        <h2 class="project-title">Mirror of Time</h2>
+        <img class="project-hero" src="images/Mirror-primary.jpg" alt="Mirror" loading="lazy">
+        <p class="project-text">
+          This installation was the result of a group project and was exhibited for several days at the V2_ lab for the unstable media.
+          Visitors would walk up to a gilded frame and a webcam would quickly send a picture of their faces through a repurposed gaming PC
+          which was hidden behind a curtain. The PC would then run a StyleGAN based aging filter on a picture of the user's face before sending
+          it to the screen hidden behind the gilded frame. The screen adjusted in near realtime and the viewer would see their face depicted as
+          older the closer they stepped to the camera. Between the dark lighting and us using a somewhat temperamental algorithm for recognising faces
+          the results became quite distorted. This gave them an emergent eerie quality that would have been hard to achieve had we set out to do it deliberately.
+        </p>
+        <div class="project-gallery">
+          <img class="gallery-thumb" src="images/Mirror-secondary.jpg" alt="Mirror secondary" loading="lazy">
+          <img class="gallery-thumb" src="images/Mirror-tertiary.jpg" alt="Mirror tertiary" loading="lazy">
+        </div>
+      </article>
+
+      <article class="project">
+        <h2 class="project-title">L-System Gardens</h2>
+        <img class="project-hero" src="images/LSystem-best.jpg" alt="L-System Drawing 1">
+        <p class="project-text">
+          The idea behind this solo project was to leverage so-called Lindenmayer systems in order to programmatically generate visually pleasing drawings of plants.
+          Previous implementations of L-System code have been mostly for mathematical interest with single plantlike structures being displayed individually.
+          Using a WYSIWYG editor programmed in Javascript with p5.js, I was able to experiment with the visual effect of layering hundreds of separately 
+          generated L-Systems over each other with some random colour variation. The results look remarkably organic coming from such a simple algorithm.
+        </p>
+        <div class="project-gallery">
+          <img class="gallery-thumb" src="images/Lsystem-filler.jpg" alt="L-System Drawing 2" loading="lazy">
+          <img class="gallery-thumb" src="images/Lsystem-secondary.jpg" alt="L-System Drawing 3" loading="lazy">
+        </div>
+      </article>
+
+      <article class="project">
+        <h2 class="project-title">Rorschach Photography</h2>
+        <img class="project-hero" src="images/camera-primary.jpg" alt="L-System Drawing 1">
+        <p class="project-text">
+          This project began as a group project with the aim to create a co-creative AI tool, which would be able to assist a human operator during part of the creative process.
+          We decided it would be interesting to experiment on the basic assumptions behind these sorts of tools and therefore chose to test what would happen if we created a tool which gave ambiguous feedback in the form of a Rorschach blot integrated into a camera screen. The trick was that the participants in our experiment were told that the Rorschach blot relied on a sophisticated AI algorithm via a hoax pamphlet. We of course debriefed them after the experiment was done and revealed the trick, but before we did so we interviewed them about how they had experienced taking pictures with the modified camera. The results of the interviews indicated that an ambiguous system such as the one we built could stimulate creative engagement, but only when participants did not feel like they were under pressure to understand the "right" way to use the system. We presented our research at the 3rd Frictional AI Workshop in 2026.
+        </p>
+        <div class="project-gallery">
+          <img class="gallery-thumb" src="images/camera-secondary.jpg" alt="L-System Drawing 2" loading="lazy">
+          <img class="gallery-thumb" src="images/camera-tertiary.jpg" alt="L-System Drawing 3" loading="lazy">
+        </div>
+      </article>
+
+      <article class="project">
+        <h2 class="project-title">Exploring Networks in VR</h2>
+        <img class="project-hero" src="images/VR-primary.png" alt="VR" loading="lazy">
+        <p class="project-text">
+          Data that takes the form of a network is often difficult to parse visually. In this group project we wanted to see whether allowing people to 
+          explore networked data by flying through a 3D representation of it in virtual reality would help them to better understand how things were connected.
+          As our dataset we chose the filmography of Tarantino films along with all the actors who have acted in at least two of them. By connecting each actor
+          to each film they had acted in a complicated web representing the clique surrounding the director was created. I taught myself how to use Unity to 
+          program an interactive virtual reality system for the (by then already quite old) Oculus Go headset. 
+          Results from user testing were inconclusive and seemed to suggest that, contrary to our expectations, a 2D representation gives an equally vivid understanding of the details of a network.
+        </p>
+        <div class="project-gallery">
+          <img class="gallery-thumb" src="images/VR-secondary.png" alt="VR secondary" loading="lazy">
+          <img class="gallery-thumb" src="images/VR-tertiary.png" alt="VR tertiary" loading="lazy">
+        </div>
+      </article>
+
+      <article class="project">
+        <h2 class="project-title">Wooden Anvils</h2>
+        <img class="project-hero" src="images/Hammer-primary.jpeg" alt="Hammer" loading="lazy">
+        <p class="project-text">
+          An apocryphal account of Pythagoras discovering musical harmony by listening to blacksmiths beat on anvils of different sizes inspired this solo project.
+          I wanted to create a way for two people to discover the interplay of harmony and dissonance while striking objects with hammers. I achieved this by
+          attaching sensitive accelerometers to chunks of wood and then running the signal from these sensors through an ethernet cable to an Arduino which
+          would then send the sensor data to a synthesising program known as Pure Data. Extensive research went into synthesising metallic and bell-like sounds
+          from scratch in order to create an interactive experience where participants could strike the wooden blocks with hammers and hear a metallic ringing sound
+          from the surrounding speakers as if they had struck a metallic object. The advantage of using hammers was that it allowed the two participants sitting
+          across from each other in chairs to visually be able to communicate the timings of their strikes.
+        </p>
+        <div class="project-gallery">
+          <img class="gallery-thumb" src="images/Hammer-secondary.jpeg" alt="Hammer secondary" loading="lazy">
+        </div>
+      </article>
+
+        <article class="project">
+        <h2 class="project-title">Can GPT-4o Tell Good and Bad Poetry Apart?</h2>
+        <img class="project-hero" src="images/LLM-primary.png" loading="lazy">
+        <p class="project-text">
+          In this experiment I collected a set of professional quality poems from the Forward Book of Poetry and a set of amateur quality poems from r/Poem on Reddit. I made sure that the poems were published after October 2023, which is the knowledge cutoff date for GPT-4o, and then I tasked GPT-4o with assigning scores out of 100 to the poems based on literary merit. It appears that, somehow, LLMs such as GPT-4o are able to do this well enough that the amateur poem scores and the professional poem scores are statistically distinct. The question that needs to be investigated is how are they able to do this? Have they developed a sense of aesthetics or is there some heuristic trick? Could a sufficiently complex heuristic be considered a sense of aesthetics?
+        </p>
+        <div class="project-gallery">
+          <img class="gallery-thumb" src="images/LLM-secondary.png" alt="LSTM secondary" loading="lazy">
+        <img class="gallery-thumb" src="images/LLM-tertiary.jpg" loading="lazy">
+        </div>
+      </article>
+
+
+      <article class="project">
+        <h2 class="project-title">LSTM Experiments</h2>
+        <img class="project-hero" src="images/LSTM-primary.jpg" alt="LSTM" loading="lazy">
+        <p class="project-text">
+          These are the outputs of a TenserFlow implementation of an Long Short-Term Memory deep learning model, which is a type of Recurrent Neural Network.
+          I was intrigued by the flexibility of this system and the fact that it could be coaxed into outputting the answers to simple subtraction and addition
+          problems as drawings of digits. Here we can see several of these outputs, each collumn with slightly varying model setups. In one case I observed the
+          impact of decreasing the batch size during training and in another case I observed what happened when more LSTM layers were added either as encoding or
+          as decoding steps. The ghostly outlines of digits resulting from the models trying to "hedge their bets" are interesting to me as a look into the strange
+          processes going on within a neural network.
+        </p>
+        <div class="project-gallery">
+          <img class="gallery-thumb" src="images/LSTM-secondary.jpg" alt="LSTM secondary" loading="lazy">
+        </div>
+      </article>
+
+    </main>
+
+  </div><!-- /.page-wrap -->
+
+  <!-- Lightbox modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="">
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
