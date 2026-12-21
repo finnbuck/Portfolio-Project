@@ -59,9 +59,9 @@ body {
 }
 
 .site-intro {
-  font-size: 1.2rem;
+  font-size: 1.3rem;
   color: #555;
-  max-width: 520px;
+  max-width: 975px;
 }
 
 /* ============================================================
@@ -79,7 +79,7 @@ body {
 }
 
 .project-title {
-  font-size: 1.7rem;
+  font-size: 2.0rem;
   font-weight: 700;
   letter-spacing: 0.02em;
   line-height: 1;
@@ -97,10 +97,10 @@ body {
 }
 
 .project-text {
-  font-size: 1.2rem;
+  font-size: 1.3rem;
   color: #333;
   margin-bottom: 28px;
-  max-width: 640px;
+  max-width: 975px;
 }
 
 .project-text + .project-text {
